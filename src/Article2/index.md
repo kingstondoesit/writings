@@ -233,6 +233,4 @@ Ollama works a little differently, as we'll see below.
     to use this summary run: `git commit -m "Updated watch command port, added onboarding-complete.png"`
     ```
 
-That's it.
-
-I hope that helps!
+I hope this helps!

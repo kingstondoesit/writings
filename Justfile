@@ -1,6 +1,6 @@
 [doc("List available commands")]
 default:
-    just --list 
+    just --list
 
 
 [doc("Install dependencies")]
@@ -16,9 +16,9 @@ install-dependencies:
 
 [doc("Build the book and open it in the browser")]
 watch:
-    mdbook serve --open --port 3001 
+    mdbook serve --open --port 3001
 
 [doc("Checkout a pull request to a new branch")]
-checkout-pr PR_NUMBER BRANCH_NAME: 
+checkout-pr PR_NUMBER BRANCH_NAME:
     git fetch origin pull/${PR_NUMBER}/head:${BRANCH_NAME}
     git checkout ${BRANCH_NAME}
